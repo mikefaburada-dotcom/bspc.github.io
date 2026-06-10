@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presbyterian Church (Reformed) in the Philippines, Inc. - Bacong, Negros Oriental</title>
+    <style>
+        /* CSS Reset and Variables for Presbyterian Theme (Deep Blue & Gold) */
+        :root {
+            --primary-color: #1a365d;
+            --secondary-color: #d69e2e;
+            --dark-bg: #2d3748;
+            --light-bg: #f7fafc;
+            --text-color: #2c3e50;
+        }
+
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light-bg);
+            color: var(--text-color);
+            line-height: 1.7;
+        }
+
+        /* Header Style with Flexbox for Logo Alignment */
+        header {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            padding: 40px 20px;
+            border-bottom: 5px solid var(--secondary-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .header-logo {
+            height: 110px;
+            width: auto;
+            border-radius: 50%;
+            border: 3px solid var(--secondary-color);
+            background-color: #ffffff;
+        }
+
+        .header-text {
+            text-align: left;
+            max-width: 800px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.2em;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+        }
+
+        header p {
+            margin: 8px 0 0 0;
+            font-style: italic;
+            color: #cbd5e0;
+            font-size: 1.1em;
+        }
+
+        /* Navigation Menu */
+        nav {
+            background-color: var(--dark-bg);
+            padding: 15px 10px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        nav a {
+            color: #ffffff;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: var(--secondary-color);
+        }
+
+        /* Hero Banner Section */
+        .hero {
+            background-color: #2b6cb0;
+            background-image: linear-gradient(rgba(26, 54, 93, 0.9), rgba(26, 54, 93, 0.9));
+            color: #ffffff;
+            padding: 100px 20px;
+            text-align: center;
+            border-bottom: 4px solid var(--secondary-color);
+        }
+
+        .hero h2 {
+            font-size: 2.2em;
+            margin: 0 0 15px 0;
+            color: var(--secondary-color);
+            font-style: italic;
+        }
+
+        .hero p {
+            font-size: 1.3em;
+            max-width: 800px;
+            margin: 0 auto;
+            color: #e2e8f0;
+        }
+
+        /* Main Structural Grid */
+        .main-container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 2.2fr 1fr;
+            gap: 40px;
+        }
+
+        .content-section {
+            background: #ffffff;
+            padding: 35px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            margin-bottom: 35px;
+            border-left: 5px solid var(--primary-color);
+        }
+
+        .content-section h2 {
+            color: var(--primary-color);
+            margin-top: 0;
+            font-size: 1.8em;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 10px;
+        }
+
+        .sidebar {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            height: fit-content;
+            border-top: 5px solid var(--secondary-color);
+            position: sticky;
+            top: 90px;
+        }
+
+        .sidebar h3 {
+            color: var(--primary-color);
+            margin-top: 0;
+            font-size: 1.4em;
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 8px;
+        }
+
+        /* Typography and Lists */
+        p {
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        ul {
+            padding-left: 25px;
+            margin-bottom: 20px;
+        }
+
+        li {
+            margin-bottom: 12px;
+        }
+
+        .confession-tag {
+            background-color: #edf2f7;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-weight: bold;
+            font-size: 0.95em;
+            color: var(--primary-color);
+        }
+
+        /* Contact Details Styling */
+        .contact-info p {
+            margin: 12px 0;
+            font-size: 1.05em;
+        }
+
+        .contact-icon {
+            font-weight: bold;
+            color: var(--secondary-color);
+            margin-right: 5px;
+        }
+
+        .fb-link {
+            display: inline-block;
+            margin-top: 5px;
+            color: #1877f2;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .fb-link:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer Style */
+        footer {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            text-align: center;
+            padding: 25px 20px;
+            margin-top: 60px;
+            border-top: 5px solid var(--secondary-color);
+        }
+
+        footer p {
+            margin: 0;
+            text-align: center;
+            font-size: 1em;
+            color: #cbd5e0;
+        }
+
+        /* Responsive Design for Tablets and Mobile Phones */
+        @media (max-width: 850px) {
+            .main-container {
+                grid-template-columns: 1fr;
+            }
+            .sidebar {
+                position: static;
+            }
+            header {
+                text-align: center;
+                flex-direction: column;
+                gap: 15px;
+            }
+            .header-text {
+                text-align: center;
+            }
+            header h1 {
+                font-size: 1.8em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section (With Logo and Church Title) -->
+    <header>
+        <img src="logo.png" alt="PCRP Logo" class="header-logo">
+        <div class="header-text">
+            <h1>Presbyterian Church (Reformed) in the Philippines, Inc.</h1>
+            <p>Sola Scriptura • Sola Gratia • Sola Fide • Solus Christus • Soli Deo Gloria</p>
+        </div>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#beliefs">What We Believe</a>
+        <a href="#polity">Our Governance</a>
+        <a href="#contact">Contact Us</a>
+    </nav>
+
+    <!-- Hero Banner (Scripture Visual Anchor) -->
+    <div class="hero" id="home">
+        <h2>"For by grace you have been saved through faith. And this is not your own doing; it is the gift of God..."</h2>
+        <p>— Ephesians 2:8 (ESV)</p>
+    </div>
+
+    <!-- Main Content Grid -->
+    <div class="main-container">
+        
+        <!-- Left Main Content Column -->
+        <div class="left-content">
+            
+            <div class="content-section">
+                <h2>Welcome to Our Church!</h2>
+                <p>Welcome to the official web space of the <strong>Presbyterian Church (Reformed) in the Philippines, Inc.</strong> located in Balayagmanok, Bacong. As a local community of believers, we confess and stand firmly under the absolute Lordship and Kingship of Jesus Christ and His Holy Word.</p>
+                <p>Our commitment is to purely proclaim the Gospel, faithfully administer the sacraments, and maintain the biblical order and discipline of the church in harmony with the historic Protestant Reformation.</p>
+            </div>
+
+            <div class="content-section" id="beliefs">
+                <h2>What We Believe (Doctrinal Standards)</h2>
+                <p>We believe that the Holy Bible is the infallible and inspired Word of God, serving as the supreme rule for our faith and Christian living. To safeguard the purity of the gospel, we formally adhere to and uphold the historic Reformed Confessions:</p>
+                <ul>
+                    <li><span class="confession-tag">Westminster Confession of Faith</span> - Along with the Westminster Shorter and Larger Catechisms.</li>
+                    <li><span class="confession-tag">The Three Forms of Unity</span> - Comprising the Belgic Confession, the Heidelberg Catechism, and the Canons of Dort.</li>
+                </ul>
+                <p>These historical standards guide us into the profound truths of God's sovereign grace in electing, redeeming, and preservation of His chosen people.</p>
+            </div>
+
+            <div class="content-section" id="polity">
+                <h2>Church Governance (Presbyterian Polity)</h2>
+                <p>Following the pattern set forth in the New Testament, our church is governed through <strong style="color: var(--primary-color);">Presbyterian church polity</strong> (governance through a council of Elders). This means that our local church is not ruled by a single human head (Episcopal) or by the autonomous vote of the congregation (Congregational), but by a plurality of ordained Teaching and Ruling Elders called to shepherd the flock.</p>
+                <p>This connectional order provides pastoral accountability, spiritual protection, and careful guidance to ensure our worship and communal life remain pure and honorable to God.</p>
+            </div>
+
+        </div>
+
